@@ -11,4 +11,5 @@ int main() {
     // test STRINGIZE
     printf("STRINGIZE: %s\n", SPLAT_PP_STRINGIZE(hello world));
     return 0;
+    SPLAT_PP_NOOP(random, things, which, are, ignored)
 }
